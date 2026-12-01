@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+  <!-- Platzhalter-Beispielbild (selbst gezeichnet, frei verwendbar), bis die Bildrechte am Foto geklärt sind -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9cdd2"/>
+      <stop offset="0.7" stop-color="#e6e3d3"/>
+      <stop offset="1" stop-color="#f1e6c8"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a24f"/>
+      <stop offset="1" stop-color="#a87b2f"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ground"><rect y="640" width="2400" height="960"/></clipPath>
+  </defs>
+  <rect width="2400" height="700" fill="url(#sky)"/>
+  <ellipse cx="1700" cy="230" rx="520" ry="90" fill="#fff" opacity="0.35"/>
+  <ellipse cx="600" cy="320" rx="420" ry="60" fill="#fff" opacity="0.28"/>
+  <!-- Hügel und Baumreihe am Horizont -->
+  <path d="M0 640 C 300 590 560 600 820 620 S 1400 580 1700 600 S 2200 610 2400 590 V 700 H 0 Z" fill="#8fa48a"/>
+  <path d="M0 660 C 140 640 220 650 330 636 C 420 625 470 646 560 640 C 700 630 760 612 880 628 C 1000 642 1080 622 1180 630 C 1300 640 1380 618 1500 626 C 1620 634 1700 616 1820 628 C 1960 642 2080 622 2200 632 C 2290 640 2350 630 2400 634 V 700 H 0 Z" fill="#45604f"/>
+  <!-- Feld mit Fahrspuren, perspektivisch -->
+  <rect y="680" width="2400" height="920" fill="url(#field)"/>
+  <g clip-path="url(#ground)" stroke="#8f6526" stroke-opacity="0.55" stroke-width="10" fill="none">
+    <path d="M1200 680 L -1400 1600"/><path d="M1200 680 L -700 1600"/><path d="M1200 680 L -100 1600"/>
+    <path d="M1200 680 L 400 1600"/><path d="M1200 680 L 850 1600"/><path d="M1200 680 L 1250 1600"/>
+    <path d="M1200 680 L 1650 1600"/><path d="M1200 680 L 2080 1600"/><path d="M1200 680 L 2600 1600"/>
+    <path d="M1200 680 L 3200 1600"/><path d="M1200 680 L 3900 1600"/>
+  </g>
+  <g clip-path="url(#ground)" stroke="#e0bd6a" stroke-opacity="0.45" stroke-width="5" fill="none">
+    <path d="M1200 680 L -1050 1600"/><path d="M1200 680 L -380 1600"/><path d="M1200 680 L 160 1600"/>
+    <path d="M1200 680 L 630 1600"/><path d="M1200 680 L 1050 1600"/><path d="M1200 680 L 1450 1600"/>
+    <path d="M1200 680 L 1860 1600"/><path d="M1200 680 L 2330 1600"/><path d="M1200 680 L 2900 1600"/>
+    <path d="M1200 680 L 3550 1600"/>
+  </g>
+  <rect y="680" width="2400" height="260" fill="url(#haze)"/>
+</svg>

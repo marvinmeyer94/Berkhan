@@ -1,0 +1,9 @@
+.DS_Store
+/.claude/
+# Marvins Originalordner – im Repo liegt die Kopie unter assets/logopaket/
+/Logos/
+# Gestaltungsvorlagen: nur lokal, nicht ausliefern
+/referenz/
+# Interne Dokumentation: nur lokal (Pflegeanleitung, Lastenheft, Entscheidungen, Prüfbericht)
+/README.md
+/docs/

@@ -1,0 +1,36 @@
+/* Selbst gehostete Webfonts (SIL OFL, Lizenzen in assets/fonts/).
+   Antiqua: Literata (variabel, mit optischer Größe) · Grotesk: Hind 400/500/600 */
+
+@font-face {
+  font-family: "Literata";
+  src: url("../assets/fonts/literata-var.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: "Hind";
+  src: url("../assets/fonts/hind-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hind";
+  src: url("../assets/fonts/hind-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hind";
+  src: url("../assets/fonts/hind-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+

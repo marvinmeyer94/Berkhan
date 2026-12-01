@@ -1,0 +1,790 @@
+{
+ "generated": "2026-12-01T19:01:38Z",
+ "zip": {
+  "path": "assets/logopaket.zip",
+  "size": 15325795
+ },
+ "files": [
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/eps/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Pistazie.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Pistazie.eps",
+   "size": 5159058
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/eps/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Schwarz.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Schwarz.eps",
+   "size": 5160402
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/eps/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Tanne.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Tanne.eps",
+   "size": 5159766
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/eps/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Weiss.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Weiss.eps",
+   "size": 5152610
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/pdf/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Pistazie.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Pistazie.pdf",
+   "size": 692230
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/pdf/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Schwarz.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Schwarz.pdf",
+   "size": 692188
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/pdf/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Tanne.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Tanne.pdf",
+   "size": 692228
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Berkhan_Agrarservice/pdf/Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Weiss.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Agrarservice_Weiss.pdf",
+   "size": 692401
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Bildmarke/eps/Berkhan_Logo_CMYK_Bildmarke_Pistazie.eps",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Pistazie.eps",
+   "size": 1153102
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Bildmarke/eps/Berkhan_Logo_CMYK_Bildmarke_Schwarz.eps",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Schwarz.eps",
+   "size": 1157050
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Bildmarke/eps/Berkhan_Logo_CMYK_Bildmarke_Tanne.eps",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Tanne.eps",
+   "size": 1157162
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Bildmarke/eps/Berkhan_Logo_CMYK_Bildmarke_Weiss.eps",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Weiss.eps",
+   "size": 1136962
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Bildmarke/pdf/Berkhan_Logo_CMYK_Bildmarke_Pistazie.pdf",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Pistazie.pdf",
+   "size": 681436
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Bildmarke/pdf/Berkhan_Logo_CMYK_Bildmarke_Schwarz.pdf",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Schwarz.pdf",
+   "size": 681468
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Bildmarke/pdf/Berkhan_Logo_CMYK_Bildmarke_Tanne.pdf",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Tanne.pdf",
+   "size": 681506
+  },
+  {
+   "element": "bildmarke",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Bildmarke/pdf/Berkhan_Logo_CMYK_Bildmarke_Weiss.pdf",
+   "name": "Berkhan_Logo_CMYK_Bildmarke_Weiss.pdf",
+   "size": 681681
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/eps/Berkhan_Logo_CMYK_Wortmarke_Hof_Pistazie.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Pistazie.eps",
+   "size": 4059594
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/eps/Berkhan_Logo_CMYK_Wortmarke_Hof_Schwarz.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Schwarz.eps",
+   "size": 4060194
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/eps/Berkhan_Logo_CMYK_Wortmarke_Hof_Tanne.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Tanne.eps",
+   "size": 4060230
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "eps",
+   "variant": "eps",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/eps/Berkhan_Logo_CMYK_Wortmarke_Hof_Weiß.eps",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Weiß.eps",
+   "size": 4053130
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/pdf/Berkhan_Logo_CMYK_Wortmarke_Hof_Pistazie.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Pistazie.pdf",
+   "size": 684831
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "schwarz",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/pdf/Berkhan_Logo_CMYK_Wortmarke_Hof_Schwarz.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Schwarz.pdf",
+   "size": 684788
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/pdf/Berkhan_Logo_CMYK_Wortmarke_Hof_Tanne.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Tanne.pdf",
+   "size": 684826
+  },
+  {
+   "element": "lockup-hof",
+   "system": "CMYK",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "weiss",
+   "path": "assets/logopaket/CMYK/Hof_Berkhan/pdf/Berkhan_Logo_CMYK_Wortmarke_Hof_Weiß.pdf",
+   "name": "Berkhan_Logo_CMYK_Wortmarke_Hof_Weiß.pdf",
+   "size": 684998
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Berkhan_Agrarservice/eps/Berkhan_Logo_Pantone_358C_Wortmarke_Agrarservice_Pistazie.eps",
+   "name": "Berkhan_Logo_Pantone_358C_Wortmarke_Agrarservice_Pistazie.eps",
+   "size": 5159410
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Berkhan_Agrarservice/eps/Berkhan_Logo_Pantone_5535C_Wortmarke_Agrarservice_Tanne.eps",
+   "name": "Berkhan_Logo_Pantone_5535C_Wortmarke_Agrarservice_Tanne.eps",
+   "size": 5160670
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Berkhan_Agrarservice/pdf/Berkhan_Logo_Pantone_358C_Wortmarke_Agrarservice_Pistazie.pdf",
+   "name": "Berkhan_Logo_Pantone_358C_Wortmarke_Agrarservice_Pistazie.pdf",
+   "size": 692459
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Berkhan_Agrarservice/pdf/Berkhan_Logo_Pantone_5535C_Wortmarke_Agrarservice_Tanne.pdf",
+   "name": "Berkhan_Logo_Pantone_5535C_Wortmarke_Agrarservice_Tanne.pdf",
+   "size": 692455
+  },
+  {
+   "element": "bildmarke",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Bildmarke/eps/Berkhan_Logo_Pantone_358C_Bildmarke_Pistazie.eps",
+   "name": "Berkhan_Logo_Pantone_358C_Bildmarke_Pistazie.eps",
+   "size": 1147478
+  },
+  {
+   "element": "bildmarke",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Bildmarke/eps/Berkhan_Logo_Pantone_5535C_Bildmarke_Tanne.eps",
+   "name": "Berkhan_Logo_Pantone_5535C_Bildmarke_Tanne.eps",
+   "size": 1157554
+  },
+  {
+   "element": "bildmarke",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Bildmarke/pdf/Berkhan_Logo_Pantone_358C_Bildmarke_Pistazie.pdf",
+   "name": "Berkhan_Logo_Pantone_358C_Bildmarke_Pistazie.pdf",
+   "size": 675706
+  },
+  {
+   "element": "bildmarke",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Bildmarke/pdf/Berkhan_Logo_Pantone_5535C_Bildmarke_Tanne.pdf",
+   "name": "Berkhan_Logo_Pantone_5535C_Bildmarke_Tanne.pdf",
+   "size": 681735
+  },
+  {
+   "element": "lockup-hof",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Hof_Berkhan/eps/Berkhan_Logo_Pantone_358C_Wortmarke_Hof_Pistazie.eps",
+   "name": "Berkhan_Logo_Pantone_358C_Wortmarke_Hof_Pistazie.eps",
+   "size": 4060030
+  },
+  {
+   "element": "lockup-hof",
+   "system": "Pantone",
+   "format": "eps",
+   "variant": "eps",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Hof_Berkhan/eps/Berkhan_Logo_Pantone_5535C_Wortmarke_Hof_Tanne.eps",
+   "name": "Berkhan_Logo_Pantone_5535C_Wortmarke_Hof_Tanne.eps",
+   "size": 4060598
+  },
+  {
+   "element": "lockup-hof",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "pistazie",
+   "path": "assets/logopaket/Pantone/Hof_Berkhan/pdf/Berkhan_Logo_Pantone_358C_Wortmarke_Hof_Pistazie.pdf",
+   "name": "Berkhan_Logo_Pantone_358C_Wortmarke_Hof_Pistazie.pdf",
+   "size": 685062
+  },
+  {
+   "element": "lockup-hof",
+   "system": "Pantone",
+   "format": "pdf",
+   "variant": "pdf",
+   "color": "tanne",
+   "path": "assets/logopaket/Pantone/Hof_Berkhan/pdf/Berkhan_Logo_Pantone_5535C_Wortmarke_Hof_Tanne.pdf",
+   "name": "Berkhan_Logo_Pantone_5535C_Wortmarke_Hof_Tanne.pdf",
+   "size": 685054
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_large/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie_large.png",
+   "size": 120002
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_large/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz_large.png",
+   "size": 117884
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_large/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne_large.png",
+   "size": 120091
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_large/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss_large.png",
+   "size": 110303
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_small/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie_small.png",
+   "size": 32757
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_small/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz_small.png",
+   "size": 32454
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_small/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne_small.png",
+   "size": 32828
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/png_small/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss_small.png",
+   "size": 30680
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/svg_vector/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Pistazie.svg",
+   "size": 17426
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/svg_vector/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz.svg",
+   "size": 17007
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/svg_vector/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Tanne.svg",
+   "size": 17426
+  },
+  {
+   "element": "lockup-agrarservice",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Berkhan_Agrarservice/svg_vector/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Agrarservice_Weiss.svg",
+   "size": 17423
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Bildmarke/png_large/Berkhan_Logo_RGB_Bildmarke_Pistazie_large.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Pistazie_large.png",
+   "size": 24696
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Bildmarke/png_large/Berkhan_Logo_RGB_Bildmarke_Schwarz_large.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Schwarz_large.png",
+   "size": 24770
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Bildmarke/png_large/Berkhan_Logo_RGB_Bildmarke_Tanne_large.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Tanne_large.png",
+   "size": 24746
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Bildmarke/png_large/Berkhan_Logo_RGB_Bildmarke_Weiss_large.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Weiss_large.png",
+   "size": 23492
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Bildmarke/png_small/Berkhan_Logo_RGB_Bildmarke_Pistazie_small.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Pistazie_small.png",
+   "size": 7235
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Bildmarke/png_small/Berkhan_Logo_RGB_Bildmarke_Schwarz_small.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Schwarz_small.png",
+   "size": 7358
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Bildmarke/png_small/Berkhan_Logo_RGB_Bildmarke_Tanne_small.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Tanne_small.png",
+   "size": 7259
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Bildmarke/png_small/Berkhan_Logo_RGB_Bildmarke_Weiss_small.png",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Weiss_small.png",
+   "size": 6960
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Bildmarke/svg_vector/Berkhan_Logo_RGB_Bildmarke_Pistazie.svg",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Pistazie.svg",
+   "size": 1230
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Bildmarke/svg_vector/Berkhan_Logo_RGB_Bildmarke_Schwarz.svg",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Schwarz.svg",
+   "size": 1070
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Bildmarke/svg_vector/Berkhan_Logo_RGB_Bildmarke_Tanne.svg",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Tanne.svg",
+   "size": 1230
+  },
+  {
+   "element": "bildmarke",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Bildmarke/svg_vector/Berkhan_Logo_RGB_Bildmarke_Weiss.svg",
+   "name": "Berkhan_Logo_RGB_Bildmarke_Weiss.svg",
+   "size": 1227
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_large/Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie_large.png",
+   "size": 84601
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_large/Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz_large.png",
+   "size": 82916
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_large/Berkhan_Logo_RGB_Wortmarke_Hof_Tanne_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Tanne_large.png",
+   "size": 84787
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_large",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_large/Berkhan_Logo_RGB_Wortmarke_Hof_Weiß_large.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Weiß_large.png",
+   "size": 76456
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_small/Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie_small.png",
+   "size": 22102
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_small/Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz_small.png",
+   "size": 21918
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_small/Berkhan_Logo_RGB_Wortmarke_Hof_Tanne_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Tanne_small.png",
+   "size": 22135
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "png",
+   "variant": "png_small",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/png_small/Berkhan_Logo_RGB_Wortmarke_Hof_Weiß_small.png",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Weiß_small.png",
+   "size": 20638
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "pistazie",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/svg_vector/Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Pistazie.svg",
+   "size": 6651
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "schwarz",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/svg_vector/Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz.svg",
+   "size": 6349
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "tanne",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/svg_vector/Berkhan_Logo_RGB_Wortmarke_Hof_Tanne.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Tanne.svg",
+   "size": 6668
+  },
+  {
+   "element": "lockup-hof",
+   "system": "RGB",
+   "format": "svg",
+   "variant": "svg_vector",
+   "color": "weiss",
+   "path": "assets/logopaket/RGB/Hof_Berkhan/svg_vector/Berkhan_Logo_RGB_Wortmarke_Hof_Weiß.svg",
+   "name": "Berkhan_Logo_RGB_Wortmarke_Hof_Weiß.svg",
+   "size": 6628
+  }
+ ],
+ "unklar": [],
+ "masters": {
+  "bildmarke": {
+   "file": "assets/master/bildmarke.svg",
+   "source": "assets/logopaket/RGB/Bildmarke/svg_vector/Berkhan_Logo_RGB_Bildmarke_Schwarz.svg",
+   "viewBox": [
+    0.0,
+    0.0,
+    500.0,
+    706.67
+   ],
+   "bildmarke": [
+    0.0,
+    0.0,
+    500.0,
+    706.67
+   ],
+   "bildmarkeHoehe": 706.67,
+   "kornBreite": 162.6,
+   "schutzzoneGemessen": 0.2301
+  },
+  "lockup-agrarservice": {
+   "file": "assets/master/lockup-agrarservice.svg",
+   "source": "assets/logopaket/RGB/Berkhan_Agrarservice/svg_vector/Berkhan_Logo_RGB_Wortmarke_Agrarservice_Schwarz.svg",
+   "viewBox": [
+    0.0,
+    0.0,
+    2857.49,
+    807.15
+   ],
+   "bildmarke": [
+    0.0,
+    0.0,
+    500.0,
+    706.67
+   ],
+   "bildmarkeHoehe": 706.67,
+   "kornBreite": 162.6,
+   "schutzzoneGemessen": 0.2301
+  },
+  "lockup-hof": {
+   "file": "assets/master/lockup-hof.svg",
+   "source": "assets/logopaket/RGB/Hof_Berkhan/svg_vector/Berkhan_Logo_RGB_Wortmarke_Hof_Schwarz.svg",
+   "viewBox": [
+    0.0,
+    0.05,
+    2463.31,
+    726.72
+   ],
+   "bildmarke": [
+    0.0,
+    20.09,
+    500.0,
+    726.76
+   ],
+   "bildmarkeHoehe": 706.67,
+   "kornBreite": 162.6,
+   "schutzzoneGemessen": 0.2301
+  }
+ },
+ "warnings": []
+}

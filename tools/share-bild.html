@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Vorschaubild erzeugen</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 32px; color: #222; }
+  img { display: block; max-width: 100%; margin: 12px 0 4px; box-shadow: 0 0 0 1px #ddd; }
+  a { display: inline-block; margin: 4px 0 24px; }
+</style>
+</head>
+<body>
+<h1>Vorschaubild und App-Icon</h1>
+<p>Erzeugt beide Bilder aus <code>data/brand.json</code> und den Master-Logos. Nach einer Farbänderung neu herunterladen und in <code>assets/</code> ersetzen.</p>
+<div id="out"></div>
+<script type="module">
+  // Aus tools/ heraus laufen die Module mit Pfaden relativ zur Projektwurzel
+  const base = new URL('../', location.href);
+  const fetchOrig = window.fetch.bind(window);
+  window.fetch = (u, o) => fetchOrig(typeof u === 'string' && !/^(https?:|data:|blob:|\/)/.test(u) ? new URL(u, base) : u, o);
+
+  const { loadData } = await import('../js/brand.js');
+  const { loadLogos } = await import('../js/logo.js');
+  const { initShapes, renderImage } = await import('../js/gen/render.js');
+  const { brand, manifest } = await loadData();
+  await loadLogos(brand, manifest);
+  await initShapes();
+
+  // Link-Vorschau 1200 × 630: Tanne-Fläche, Pistazie-Abbinder, Logo mittig darüber (wie Instagram I1)
+  const share = { layers: [
+    { shape: 'fill', color: 'a' },
+    { shape: 'bogen', color: 'b' },
+    { shape: 'lockup', color: 'b', anchor: 'center-above-bogen', size: 0.24 },   // passt auch in einen quadratischen Ausschnitt
+  ] };
+  // App-Icon 180 × 180: Bildmarke Pistazie auf Tanne
+  const icon = { layers: [{ shape: 'fill', color: 'a' }, { shape: 'vollbild', color: 'b', size: 0.62 }] };
+
+  const jobs = [
+    { name: 'share.png', tpl: share, opts: { W: 1200, H: 630, variant: 'tanne', logoId: 'lockup-agrarservice', abbinder: 0.13 } },
+    { name: 'apple-touch-icon.png', tpl: icon, opts: { W: 180, H: 180, variant: 'tanne' } },
+  ];
+  window.__images = {};
+  for (const j of jobs) {
+    const blob = await renderImage(brand, j.tpl, j.opts);
+    const url = URL.createObjectURL(blob);
+    window.__images[j.name] = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(blob); });
+    document.getElementById('out').insertAdjacentHTML('beforeend',
+      `<img src="${url}" alt="${j.name}" style="width:${Math.min(600, j.opts.W)}px"><a href="${url}" download="${j.name}">${j.name} herunterladen</a>`);
+  }
+  window.__ready = true;
+</script>
+</body>
+</html>

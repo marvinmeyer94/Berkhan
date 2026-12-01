@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Logo-Prüfung</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 24px; background: #fff; color: #222; }
+  .grid { display: flex; flex-wrap: wrap; gap: 16px; }
+  figure { margin: 0; width: 220px; }
+  .board { height: 260px; display: grid; place-items: center; padding: 10px;
+    background: repeating-conic-gradient(#d9d9d9 0 25%, #fff 0 50%) 0 0 / 16px 16px; }
+  .board img { max-width: 100%; max-height: 100%; }
+  figcaption { font-size: 12px; word-break: break-all; margin-top: 4px; }
+  .ok { color: #1a7f37; } .bad { color: #c00; font-weight: 600; }
+  pre { background: #f4f4f4; padding: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>Logo-Prüfung: Aussparungen</h1>
+<p>Rendert jede Bildmarken-Datei auf Schachbrett und fragt die Deckkraft an Lückenpunkten ab (0 = transparent).</p>
+<div class="grid" id="grid"></div>
+<pre id="log"></pre>
+<script type="module">
+const base = '../assets/logopaket/RGB/Bildmarke/';
+const colors = ['Schwarz', 'Tanne', 'Pistazie', 'Weiss'];
+const files = colors.flatMap(c => [
+  `svg_vector/Berkhan_Logo_RGB_Bildmarke_${c}.svg`,
+  `png_large/Berkhan_Logo_RGB_Bildmarke_${c}_large.png`,
+  `png_small/Berkhan_Logo_RGB_Bildmarke_${c}_small.png`,
+]);
+// Punkte in SVG-Einheiten (viewBox 500 × 706.67)
+const gaps = { 'Korn1/Korn2': [150, 172], 'Korn2/Korn3': [155, 352], 'Korn3/Korn4': [155, 532], 'Körner/B oben': [195, 100], 'Körner/B Mitte': [195, 400] };
+const fills = { 'Korn 1': [100, 80], 'B-Körper': [350, 350] };
+const log = [];
+for (const f of files) {
+  const img = new Image();
+  img.src = base + f;
+  await img.decode();
+  const W = 1000, H = Math.round(1000 * 706.67 / 500);
+  const c = new OffscreenCanvas(W, H), ctx = c.getContext('2d');
+  ctx.drawImage(img, 0, 0, W, H);
+  const a = ([x, y]) => ctx.getImageData(Math.round(x * W / 500), Math.round(y * H / 706.67), 1, 1).data[3];
+  const g = Object.entries(gaps).map(([k, p]) => [k, a(p)]);
+  const fl = Object.entries(fills).map(([k, p]) => [k, a(p)]);
+  const okGaps = g.every(([, v]) => v === 0), okFill = fl.every(([, v]) => v === 255);
+  // Randpixel: gibt es irgendwo eine nicht-transparente Fläche außerhalb der Form? (Ecken prüfen)
+  // unten links liegt im 4. Korn (gefüllt), daher nicht prüfen
+  const corners = [[2, 2], [498, 2], [498, 704]].map(a);
+  const okCorners = corners.every(v => v === 0) || f.endsWith('.png') && corners.every(v => v < 10);
+  log.push(`${f}\n  Lücken: ${g.map(([k, v]) => `${k}=${v}`).join(', ')}\n  Fläche: ${fl.map(([k, v]) => `${k}=${v}`).join(', ')}\n  Ecken: ${corners.join(', ')}\n  → ${okGaps && okFill && okCorners ? 'OK' : 'AUFFÄLLIG'}`);
+  const fig = document.createElement('figure');
+  fig.innerHTML = `<div class="board"><img src="${img.src}" alt=""></div><figcaption class="${okGaps && okFill ? 'ok' : 'bad'}">${f.split('/').pop()}</figcaption>`;
+  document.getElementById('grid').append(fig);
+}
+document.getElementById('log').textContent = log.join('\n');
+window.__result = log;
+</script>
+</body>
+</html>
