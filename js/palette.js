@@ -13,7 +13,11 @@ export function paletteText(brand) {
     [sys.rgb.label, fmt.rgb(c)],
     [sys.cmyk.label, fmt.cmyk(c)],
     [sys.pantone.label, c.pantone && `${c.pantone.c} / ${c.pantone.u}`],
-    [sys.ral.label, c.ral && (c.ralFinal === false ? `${c.ral} (${brand.notes.nichtFinal.toLowerCase()})` : c.ral)],
+    [sys.ral.label, c.ral && [
+      c.ral,
+      c.ralFinal === false ? `(${brand.notes.nichtFinal.toLowerCase()})` : '',
+      c.ralAlternative ? `(${brand.notes.alternative}: ${c.ralAlternative})` : '',
+    ].filter(Boolean).join(' ')],
     [sys.lab.label, fmt.lab(c)],
     [sys.swatch.label, c.swatch],
   ].filter(([k, v]) => v && shown.has(k));

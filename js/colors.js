@@ -31,7 +31,11 @@ export function renderColors(host, brand) {
           cp('pantone', c.pantone.c, `PANTONE ${c.pantone.c}`),
           cp('pantone', c.pantone.u, `PANTONE ${c.pantone.u}`),
         ]),
-        row('ral', c.ral && [cp('ral', c.ral), c.ralFinal === false && h('span', { class: 'flag' }, brand.notes.nichtFinal)]),
+        row('ral', c.ral && [
+          cp('ral', c.ral),
+          c.ralFinal === false && h('span', { class: 'flag' }, brand.notes.nichtFinal),
+          c.ralAlternative && h('span', { class: 'alt-value' }, h('span', { class: 'alt-label' }, brand.notes.alternative), cp('ral', c.ralAlternative)),
+        ]),
         row('lab', c.lab && cp('lab', fmt.lab(c), fmt.lab(c).replaceAll('−', '-'))),
         row('swatch', c.swatch && cp('swatch', c.swatch)),
       ),

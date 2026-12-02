@@ -20,8 +20,8 @@
       "rgb": [192, 219, 146],
       "cmyk": [28, 0, 55, 0],
       "pantone": { "c": "358 C", "u": "358 U" },
-      "ral": "RAL 6019 Weißgrün",
-      "ralFinal": false,
+      "ral": "RAL Design System 120 80 40",
+      "ralAlternative": "RAL 6019 Weißgrün",
       "lab": [84, -21, 33]
     },
     {
@@ -84,7 +84,8 @@
 
   "notes": {
     "schwarz": "Rich Black nur nach Absprache mit der Druckerei für große Flächen.",
-    "nichtFinal": "Noch nicht final"
+    "nichtFinal": "Noch nicht final",
+    "alternative": "Alternative"
   },
 
   "backgrounds": [

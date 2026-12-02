@@ -100,3 +100,23 @@ export function download(blob, filename) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 }
+
+/**
+ * Kleines Fenster (natives <dialog>: Fokus bleibt drin, Esc schließt).
+ * actions: [{ label, primary, onClick }] – onClick läuft im Klick (z. B. Dateiauswahl öffnen), danach schließt das Fenster.
+ */
+export function modal({ title, text, actions }) {
+  const dlg = h('dialog', { class: 'modal', 'aria-labelledby': 'modal-title' },
+    h('h3', { id: 'modal-title' }, title),
+    h('p', {}, text),
+    h('div', { class: 'modal-actions' }, actions.map(a => h('button', {
+      type: 'button', class: `btn${a.primary ? ' primary' : ''}`,
+      onclick: () => { a.onClick?.(); dlg.close(); },
+    }, a.label))));
+  dlg.addEventListener('close', () => dlg.remove());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });   // Klick auf den Hintergrund
+  document.body.append(dlg);
+  dlg.showModal();
+  dlg.querySelector('.btn.primary')?.focus();
+  return dlg;
+}

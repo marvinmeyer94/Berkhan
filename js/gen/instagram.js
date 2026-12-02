@@ -369,6 +369,7 @@ export function createInstagram(brand) {
 
   async function exportTile(mode) {
     if (layout?.overflow) return;
+    if (tpl().photo && !image.requireOwnPhoto()) return;
     const btn = mode === 'download' ? dlBtn : addTileBtn;
     btn.disabled = true;
     try {

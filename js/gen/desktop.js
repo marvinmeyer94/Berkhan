@@ -198,6 +198,7 @@ export function createDesktop(brand, { kind = 'desktop', fixedFormat = null, ove
 
   async function doExport() {
     if (dlBtn.disabled) return;
+    if (tpl().photo && !image.requireOwnPhoto()) return;
     dlBtn.disabled = true;
     try {
       const blob = await renderImage(brand, tpl(), opts(), { format: st.out, photoImg: tpl().photo ? image.photo.img : null });

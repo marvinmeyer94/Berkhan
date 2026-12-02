@@ -1,7 +1,7 @@
 // Bild für Generatoren: Upload/Drag & Drop, Zoom und Verschieben (Maus, Trackpad, Touch).
 // Bilder bleiben im Browser (Object-URL), nichts wird hochgeladen.
 
-import { h } from '../ui.js';
+import { h, modal } from '../ui.js';
 import { photoRect } from './render.js';
 
 export function createImageControl(brand, { onChange, getFormat, getArea = null }) {
@@ -160,5 +160,19 @@ export function createImageControl(brand, { onChange, getFormat, getArea = null 
     h('div', { class: 'range-row' }, h('span', { class: 'range-label' }, 'Zoom'), zoom),
     msg);
 
-  return { photo, controls, attach, loadSample, setPhoto, upscaleWarning, clamp };
+  /** Platzhalterbild darf nicht exportiert werden: Hinweis mit direktem Weg zur Fotoauswahl. Gibt true zurück, wenn exportiert werden darf. */
+  function requireOwnPhoto() {
+    if (!photo.sample) return true;
+    modal({
+      title: 'Eigenes Foto wählen',
+      text: 'Das Beispielbild ist nur ein Platzhalter. Lade ein eigenes Foto hoch, dann kannst du herunterladen.',
+      actions: [
+        { label: 'Foto wählen', primary: true, onClick: () => fileInput.click() },
+        { label: 'Abbrechen' },
+      ],
+    });
+    return false;
+  }
+
+  return { photo, controls, attach, loadSample, setPhoto, upscaleWarning, clamp, pick: () => fileInput.click(), requireOwnPhoto };
 }
