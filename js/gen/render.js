@@ -151,12 +151,18 @@ const SHAPES = {
     return `<g fill="${color}">${body}<rect x="0" y="${f(shaftY)}" width="${W}" height="${f(hb)}"/></g>`;
   },
 
-  // B-Anschnitt: Körner + Schaft, volle Höhe, rechts angeschnitten
+  // B-Anschnitt: Körner + Schaft, volle Höhe, rechts angeschnitten.
+  // Fläche vom Schaft bis zur rechten Kante deckt die beginnende Rundung des B-Bauchs oben und unten ab (wie in den Entwürfen).
   anschnitt: ({ brand, W, H, color }) => {
     const mt = metrics('bildmarke');
     const k = H / mt.bildmarkeHoehe;
     const cut = brand.generator.shapes.anschnitt.cut;
-    return `<g fill="${color}" transform="translate(${f(W - cut * k)} ${f(-mt.bildmarke[1] * k)}) scale(${f(k)})">${markup('bildmarke')}</g>`;
+    const tx = W - cut * k;
+    const x0 = SHAFT_X + 1;                       // 1 Einheit rechts der Schaftkante: die Kante bildet weiter der B-Körper
+    const fillW = (W - tx) / k - x0 + 2;          // bis über die rechte Formatkante
+    const top = mt.bildmarke[1] - 2, height = mt.bildmarkeHoehe + 4;
+    return `<g fill="${color}" transform="translate(${f(tx)} ${f(-mt.bildmarke[1] * k)}) scale(${f(k)})">${markup('bildmarke')}`
+      + `<rect x="${f(x0)}" y="${f(top)}" width="${f(fillW)}" height="${f(height)}"/></g>`;
   },
 
   // Lockup: oben links am Rand, unten rechts im Abbinder, oder mittig über dem Bogen (I1)
