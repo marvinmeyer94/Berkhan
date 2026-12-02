@@ -3,13 +3,18 @@
 import { h } from './ui.js';
 
 /** Segmentleiste mit gleitender Markierung. Gesperrte Optionen nennen beim Antippen den Grund. */
-export function segmented(label, options, onPick, { cols, className } = {}) {
+export function segmented(label, options, onPick, { cols, className, groups = null } = {}) {
   const thumb = h('span', { class: 'seg-thumb', 'aria-hidden': 'true' });
   const buttons = options.map(o => h('button', {
-    type: 'button', role: 'radio', class: 'seg-opt', 'data-value': o.value, 'aria-checked': 'false', 'aria-label': o.aria,
+    type: 'button', role: 'radio', class: 'seg-opt', 'data-value': o.value, 'data-group': o.group ?? '', 'aria-checked': 'false', 'aria-label': o.aria,
   }, o.swatch ?? null, h('span', { class: 'seg-label' }, o.label, o.sub ? h('small', {}, o.sub) : null)));
+  // Gruppen: Zwischenüberschrift über der jeweiligen Reihe (z. B. Digital / Print)
+  const groupHeads = {};
+  const items = groups
+    ? Object.keys(groups).flatMap(g => [groupHeads[g] = h('span', { class: 'seg-group', 'aria-hidden': 'true' }, groups[g]), ...buttons.filter(b => b.dataset.group === g)])
+    : buttons;
   const hint = h('p', { class: 'bar-hint', 'aria-live': 'polite' });
-  const group = h('div', { class: 'seg', role: 'radiogroup', 'aria-label': label, style: cols ? { gridTemplateColumns: `repeat(${cols}, 1fr)` } : null }, thumb, buttons);
+  const group = h('div', { class: 'seg', role: 'radiogroup', 'aria-label': label, style: cols ? { gridTemplateColumns: `repeat(${cols}, 1fr)` } : null }, thumb, items);
   let baseHint = '';
   const showReason = b => { hint.textContent = b.dataset.reason || baseHint; hint.classList.toggle('is-reason', Boolean(b.dataset.reason)); };
   const resetHint = () => { hint.textContent = baseHint; hint.classList.remove('is-reason'); };
@@ -54,6 +59,15 @@ export function segmented(label, options, onPick, { cols, className } = {}) {
         if (reason) { b.setAttribute('aria-disabled', 'true'); b.dataset.reason = reason; }
         else { b.removeAttribute('aria-disabled'); delete b.dataset.reason; }
       });
+      if (groups && cols) {
+        // jede Reihe füllt die ganze Breite, leere Gruppen verschwinden
+        for (const g of Object.keys(groups)) {
+          const visible = buttons.filter(b => b.dataset.group === g && !b.hidden);
+          groupHeads[g].hidden = !visible.length;
+          const span = visible.length && cols % visible.length === 0 ? cols / visible.length : 1;
+          visible.forEach(b => { b.style.gridColumn = `span ${span}`; });
+        }
+      }
       baseHint = extra;
       resetHint();
       moveThumb();

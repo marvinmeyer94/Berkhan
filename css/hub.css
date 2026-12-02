@@ -608,3 +608,7 @@ html, body { overflow-x: clip; }
 .modal-actions .btn.primary { flex: 1; justify-content: center; }
 @keyframes modal-in { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
 @keyframes fade-in { from { opacity: 0; } }
+
+/* Format-Leiste: Zwischenüberschriften Digital / Print */
+.seg-group { grid-column: 1 / -1; position: relative; z-index: 1; padding: 6px 8px 0; font: 500 11.5px/1.2 var(--font-grotesk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg-group ~ .seg-group { padding-top: 10px; }

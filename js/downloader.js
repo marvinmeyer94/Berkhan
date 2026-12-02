@@ -1,7 +1,7 @@
 // Logo-Downloader: Use Cases als Voreinstellung, Logo-Wahl, Auswahlleisten, Vorschau, Export.
 // Reihenfolge der Abhängigkeiten: Use Case → Logo → Farbe → Format → Hintergrund → Größe.
 
-import { h, icon, info, download, announce } from './ui.js';
+import { h, icon, info, download, announce, modal } from './ui.js';
 import { segmented, dot, numberField } from './controls.js';
 import { logo } from './logo.js';
 import { overlay, boxes } from './clearspace.js';
@@ -263,7 +263,6 @@ function render() {
   ui.bars.color.update(s.color);
   const allowed = ucFormats();
   ui.bars.format.update(s.format, { reasonOf: id => formatReason(id), hide: id => !allowed.includes(id) });
-  ui.bars.format.el.querySelector('.seg').style.gridTemplateColumns = `repeat(${Math.min(4, allowed.length)}, 1fr)`;
 
   // Hintergrund nur für RGB-Formate
   ui.bars.bg.el.hidden = print;
@@ -361,6 +360,22 @@ function renderUseCases() {
   ui.ucPanel.replaceChildren(h('p', {}, text), h('div', { class: 'uc-actions' }, actions));
 }
 
+/** Pantone nur nach Rückfrage (einmal pro Sitzung), sonst direkt wählen. */
+let pantoneOk = false;
+function pickFormat(id) {
+  const f = fmt(id);
+  if (f.system !== 'Pantone' || pantoneOk || fmt(state.format).system === 'Pantone') { set({ format: id }); return; }
+  const t = brand.pantoneConfirm;
+  const cmyk = brand.formats.find(x => x.system === 'CMYK' && x.ext === f.ext);
+  modal({
+    title: t.title, text: t.text,
+    actions: [
+      { label: t.yes, primary: true, onClick: () => { pantoneOk = true; set({ format: id }); } },
+      { label: t.no, onClick: () => cmyk && set({ format: cmyk.id }) },
+    ],
+  });
+}
+
 function pickUseCase(id) {
   if (state.useCase === id) { set({ useCase: null }); return; }   // zweiter Klick hebt auf
   const uc = brand.useCases.find(u => u.id === id);
@@ -416,10 +431,10 @@ export function renderDownloader(host, brandData, manifestData) {
   const bars = {
     logo: segmented('Logo', brand.logos.map(l => ({ value: l.id, label: l.label, swatch: h('span', { class: 'logo-art' }, logo(l.id)) })), v => set({ logo: v }), { className: 'bar-logo' }),
     color: segmented('Farbe', brand.colors.map(c => ({ value: c.id, label: colorName(c.id), swatch: dot(c.id) })), v => set({ color: v }), { cols: 4 }),
-    format: segmented('Format', brand.formats.map(f => ({ value: f.id, label: f.label, sub: f.sub, aria: `${f.label} ${f.sub}` })), v => set({ format: v }), { cols: 4 }),
+    format: segmented('Format', brand.formats.map(f => ({ value: f.id, label: f.label, sub: f.sub, group: f.group, aria: `${f.label} ${f.sub}` })), pickFormat, { cols: 4, groups: brand.formatGroups }),
     bg: segmented('Hintergrund', bgs().map(b => ({ value: b.id, label: b.id === 'transparent' ? 'ohne' : b.label, swatch: dot(b.id) })), v => set({ bg: v }), { cols: 4 }),
   };
-  bars.format.head.append(info('SVG, PNG, JPG und WebP entstehen hier im Browser. PDF und EPS sind die Originaldateien für Druck und Werbetechnik: CMYK für Druckereien, Pantone für Sonderfarben und Folien.', { label: 'Welches Format?', align: 'right' }));
+  bars.format.head.append(info('SVG und PNG für Bildschirm, Website und Office entstehen hier im Browser. PDF und EPS sind die Originaldateien für Druck und Werbetechnik: CMYK für Druckereien, Pantone für Sonderfarben und Folien.', { label: 'Welches Format?', align: 'right' }));
 
   // Fläche (mit Hintergrund)
   const cw = numberField('Breite in Pixel', (v, done) => set({ canvas: { ...state.canvas, w: v } }, { save: done }));

@@ -157,8 +157,6 @@
   "formats": [
     { "id": "svg",         "label": "SVG",  "sub": "Vektor",  "group": "screen", "source": "master", "readme": "Vektor für Websites und Grafikprogramme, beliebig skalierbar." },
     { "id": "png",         "label": "PNG",  "sub": "Bild",    "group": "screen", "source": "master", "raster": true, "readme": "Bild, auf Wunsch mit transparentem Hintergrund – für Word, PowerPoint, E-Mail." },
-    { "id": "jpg",         "label": "JPG",  "sub": "Foto",    "group": "screen", "source": "master", "raster": true, "needsBackground": true, "readme": "Bild mit Hintergrund, überall lesbar." },
-    { "id": "webp",        "label": "WebP", "sub": "Web",     "group": "screen", "source": "master", "raster": true, "readme": "Kleines Bildformat für Websites." },
     { "id": "pdf-cmyk",    "label": "PDF",  "sub": "CMYK",    "group": "print",  "source": "logopaket", "system": "CMYK",    "ext": "pdf", "readme": "Druckdaten für die Druckerei (CMYK). Meist reicht das PDF." },
     { "id": "eps-cmyk",    "label": "EPS",  "sub": "CMYK",    "group": "print",  "source": "logopaket", "system": "CMYK",    "ext": "eps", "readme": "Dasselbe als EPS, für ältere Programme und Plotter-Software." },
     { "id": "pdf-pantone", "label": "PDF",  "sub": "Pantone", "group": "print",  "source": "logopaket", "system": "Pantone", "ext": "pdf", "readme": "Sonderfarbe Pantone. C und U sind dieselbe Farbe (gestrichenes/ungestrichenes Papier)." },
@@ -175,6 +173,15 @@
       { "w": 1200, "h": 630,  "label": "Link-Vorschau" }
     ],
     "logoPct": { "default": 50, "min": 10, "max": 100 }
+  },
+
+  "formatGroups": { "screen": "Digital", "print": "Print" },
+
+  "pantoneConfirm": {
+    "title": "Wirklich Pantone?",
+    "text": "Pantone ist eine fertig gemischte Sonderfarbe. Die braucht nur, wer ausdrücklich danach fragt – etwa für Folienplot, Schilder oder Druck mit Sonderfarbe. Für normale Drucksachen wie Flyer, Briefpapier oder Anzeigen ist CMYK richtig.",
+    "yes": "Ja, Pantone",
+    "no": "Lieber CMYK"
   },
 
   "rasterSizes": {
@@ -201,14 +208,14 @@
     },
     {
       "id": "office", "label": "Word, PowerPoint",
-      "formats": ["png", "jpg"],
+      "formats": ["png"],
       "text": "PNG mit transparentem Hintergrund in drei Größen.",
       "preset": { "logo": "lockup-agrarservice", "color": "tanne", "bg": "transparent", "format": "png", "size": 1200, "clearspace": true },
       "package": { "name": "office", "items": [ { "formats": ["png"], "colors": "current", "sizes": [600, 1200, 2400], "clearspace": true } ] }
     },
     {
       "id": "digital", "label": "Website, Bildschirm",
-      "formats": ["svg", "png", "webp", "jpg"],
+      "formats": ["svg", "png"],
       "text": "SVG für Websites, PNG für alles andere. Alle Farben, mit Schutzzone.",
       "preset": { "logo": "lockup-agrarservice", "color": "tanne", "bg": "transparent", "format": "svg", "clearspace": true },
       "package": { "name": "digital", "items": [ { "formats": ["svg"], "colors": "all", "clearspace": true }, { "formats": ["png"], "colors": "all", "sizes": [1200], "clearspace": true } ] }
